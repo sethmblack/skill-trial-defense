@@ -3,8 +3,9 @@ name: trial-defense
 description: Maintain your position and composure under hostile questioning designed to trap, discredit, or force recantation. When they come for you with questions, answer with faith.
 license: MIT
 metadata:
-  version: 1.0.1
+  version: 1.0.5222
   author: sethmblack
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - storytelling
 - transformation
@@ -301,7 +302,7 @@ When they ask something designed to condemn either way, transform it.
 
 **The Simple Declaration:**
 "I heard. I obeyed. I know what I know."
-→ Your version: 1.0.0"I assessed. I decided. I stand by it."
+→ Your version: "I assessed. I decided. I stand by it."
 
 **The Children's Wisdom:**
 "Children say that people are hanged sometimes for speaking the truth."
